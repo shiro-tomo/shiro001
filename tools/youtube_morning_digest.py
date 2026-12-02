@@ -26,7 +26,6 @@ NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/sche
 
 ECONOMY = [
     ("テレ東BIZ ダイジェスト", "UCkKVQ_GNjd8FbAuT6xDcWgg", 3),
-    ("ごけラジ", "UCgvLNoHKiwkdscftXabOu7Q", 1),
 ]
 AI_TECH = [
     ("AI大学", "UCXo1SsIDZ_dke2Nr1r3qk6w", 1),
